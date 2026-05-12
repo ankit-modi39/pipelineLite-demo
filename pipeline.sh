@@ -9,6 +9,6 @@ ls -la
 echo "==========================================================="
 echo
 echo "[1/2] running pretend tests"
-sleep 1
+exit 7
 echo "  OK"
 echo "[2/2] success"
